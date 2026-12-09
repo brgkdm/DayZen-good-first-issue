@@ -1,10 +1,10 @@
-## Announcement: 
-Thank you for your contributions. Please check out the contents of my other repository and rate it if you like it. Thanks. 
+## 📢 Announcement
+
+Thank you for your contributions! Please check out my other repository and rate it if you like it. Thanks!
 
 https://github.com/exc-analyzer/exc
 
 ## 🚀 Live Demo
-
 
 [View DayZen Live](https://day-zen-good-first-issue.vercel.app/)
 
@@ -40,19 +40,20 @@ A simple and user-friendly interface that enables users to easily plan and track
 ## 👥 Contributors
 - brgkdm — Project Founder
 - Harshit (@Harshitcodes01) — Contributor
+
 ## ⚠️ Important Note
 This project is open for collaborative development.
 
 ## 📂 Project Structure
 
-The project is organized into clear directories to keep code maintainable and easy to navigate:
+The project is organized into clear directories to keep the code maintainable and easy to navigate.
 
 ### 📁 Folder Details
 - DayZen/index.html → Main landing page
 - DayZen/css/ → Contains modular stylesheets for pages and components (`index.css`, `brand.css`, `blog.css`, `communication.css`, `new-project.css`, `about.css`, `help.css`, `profile.css`, etc.)
 - DayZen/js/ → Contains JavaScript files for interactive functionality (`script.js`, `theme-toggle.js`, `indexacc.js`, `communication.js`, `new-project.js`, etc.)
 - DayZen/pages/ → Secondary HTML pages (About, Blog, Communication, Help, Profile, Register, New Project)
-- DayZen/assets/images/ → Image assets (logos, icons, illustrations)
+- DayZen/assets/images/ → Image assets (logos, icons, and illustrations)
 
 ### 🖼️ Assets - Images
 - logos/ → Branding images
@@ -75,29 +76,28 @@ git clone <repo-link>
 cd DayZen
 ```
 
-3. Open `DayZen/index.html` in your browser
+3. Open `DayZen/index.html` in your browser.
 
 ## 🔧 Optional (Recommended)
 Use Live Server in VS Code for a better development experience:
 
-- Install the Live Server extension  
-- Right-click on `DayZen/index.html`  
-- Click "Open with Live Server"  
+- Install the Live Server extension.
+- Right-click on `DayZen/index.html`.
+- Click "Open with Live Server".
 
 ## 🚀 Future Improvements
-- Add mobile responsiveness  
-- Implement user authentication system
-- Integrate with health monitoring apps, insead of showing the entire health stats. we can make it simple by giving a weighted score on all the aspects.
-- Implementing the screen time tracker, not just reading the hours used but the user must be able to neglect the apps that are usefull for productivity so that it does not add up in the screen time.
-
+- Add mobile responsiveness.
+- Implement a user authentication system.
+- Integrate with health monitoring apps. Instead of displaying all health statistics, provide a simple weighted score based on different aspects.
+- Implement a screen time tracker that allows users to exclude productivity-related apps from their screen time calculations.
 
 Contributed by Megha 🚀
 
 ## Help and Support
 
-If you need help or face any issues,feel free to:
-- Open an issue in this repository
-- Contact the maintainers
-- Check existing discussions for solution
+If you need help or face any issues, feel free to:
+- Open an issue in this repository.
+- Contact the maintainers.
+- Check existing discussions for solutions.
 
 Developed by Berat Gökdemir (brgkdm)
